@@ -5,15 +5,17 @@
 //   • about_text from DB replaces the three hardcoded <p> blocks
 //     (paragraphs are split on double-newline "\n\n")
 //   • location and availability_status from DB replace hardcoded fact values
-//   • INTERESTS chips and Projects Built / Primary Stack facts kept as-is
-//     (these aren't in the profile table — still static)
+//   • Projects Built is counted automatically from the projects API
+//   • INTERESTS chips and Primary Stack fact kept as-is (still static)
 //   • Loading shimmer shown while fetching
 
 import useProfile from '../hooks/useProfile'
+import { useProjects } from '../hooks/useProjects'
 import './About.css'
 
 export default function About() {
     const { profile, loading } = useProfile()
+    const { projects, loading: projectsLoading, error: projectsError } = useProjects()
 
     // ── Derive display values ─────────────────────────────────────────────
     const aboutText = profile?.about_text || ''
@@ -30,7 +32,10 @@ export default function About() {
     // Build the dynamic quick-facts — location + availability come from DB,
     // the rest stay static.
     const facts = [
-        { value: '2+', label: 'Projects Built' },
+        // Projects Built is counted automatically from the projects in the DB
+        ...(!projectsLoading && !projectsError && projects.length > 0
+            ? [{ value: String(projects.length), label: 'Projects Built' }]
+            : []),
         { value: 'PERN', label: 'Primary Stack' },
         ...(location ? [{ value: location, label: 'Based in' }] : []),
         ...(availabilityStatus ? [{ value: availabilityStatus, label: 'Availability' }] : []),
