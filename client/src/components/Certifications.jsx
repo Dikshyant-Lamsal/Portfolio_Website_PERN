@@ -5,53 +5,28 @@ import './Certifications.css'
 
 const CERTIFICATIONS = [
     {
-        title: '100 Days of Python Bootcamp',
-        issuer: 'Udemy — Angela Yu',
-        year: '2025',
-        icon: '🐍',
+        title: 'Machine Learning Specialization',
+        issuer: 'DeepLearning.AI & Stanford Online — Coursera',
+        year: '2026',
+        icon: '🤖',
     },
     {
-        title: '100 Days of Web Development',
-        issuer: 'Udemy — Angela Yu',
+        title: 'Neural Networks and Deep Learning',
+        issuer: 'DeepLearning.AI — Coursera',
+        year: '2026',
+        icon: '🧠',
+    },
+    {
+        title: 'The Complete Full-Stack Web Development Bootcamp',
+        issuer: 'Udemy — Dr. Angela Yu',
         year: '2025',
         icon: '🌐',
     },
     {
-        title: 'Snowflake Platform On-Demand Training',
-        issuer: 'Snowflake',
-        year: '2026',
-        icon: '❄️',
-    },
-    {
-        title: 'MERN Stack React Node JS',
-        issuer: 'MindLuster',
+        title: '100 Days of Python Bootcamp',
+        issuer: 'Udemy — Angela Yu',
         year: '2025',
-        icon: '⚛️',
-    },
-    {
-        title: 'JavaScript: Beginner to Professional',
-        issuer: 'MindLuster',
-        year: '2024',
-        icon: '{ }',
-    },
-    {
-        title: 'Python Programming Language',
-        issuer: 'MindLuster',
-        year: '2024',
         icon: '🐍',
-    },
-    {
-        title: 'Java for Beginners',
-        issuer: 'MindLuster',
-        year: '2023',
-        icon: '☕',
-    },
-    {
-        title: 'Smart India Hackathon',
-        issuer: 'Government of India',
-        year: '2024',
-        icon: '🏆',
-        achievement: 'Participant',
     },
 ]
 

@@ -45,11 +45,35 @@ const SKILL_CATEGORIES = [
         title: 'Languages',
         icon: '{ }',
         skills: [
-            { name: 'JavaScript' },
             { name: 'Python' },
+            { name: 'JavaScript' },
             { name: 'Java' },
             { name: 'C' },
-            { name: 'Motoko' },
+            { name: 'SQL' },
+        ],
+    },
+    {
+        title: 'Machine Learning & AI',
+        icon: '🧠',
+        skills: [
+            { name: 'PyTorch' },
+            { name: 'scikit-learn' },
+            { name: 'Hugging Face Transformers' },
+            { name: 'Graph Neural Networks' },
+            { name: 'Reinforcement Learning' },
+            { name: 'Pandas & NumPy' },
+        ],
+    },
+    {
+        title: 'MLOps & Data Engineering',
+        icon: '📊',
+        skills: [
+            { name: 'MLflow' },
+            { name: 'Apache Airflow' },
+            { name: 'Docker' },
+            { name: 'FastAPI' },
+            { name: 'ETL Pipelines' },
+            { name: 'Streamlit' },
         ],
     },
     {
@@ -71,6 +95,7 @@ const SKILL_CATEGORIES = [
             { name: 'Node.js' },
             { name: 'Express.js' },
             { name: 'REST APIs' },
+            { name: 'JWT Authentication' },
         ],
     },
     {
@@ -81,6 +106,7 @@ const SKILL_CATEGORIES = [
             { name: 'MySQL' },
             { name: 'MongoDB' },
             { name: 'Snowflake' },
+            { name: 'Supabase' },
         ],
     },
     {
@@ -89,6 +115,7 @@ const SKILL_CATEGORIES = [
         skills: [
             { name: 'Vercel' },
             { name: 'Render' },
+            { name: 'Neon' },
             { name: 'Microsoft Azure' },
         ],
     },
@@ -98,18 +125,19 @@ const SKILL_CATEGORIES = [
         skills: [
             { name: 'Git & GitHub' },
             { name: 'VS Code' },
-            { name: 'DFINITY SDK' },
             { name: 'Cloudinary' },
+            { name: 'pytest' },
         ],
     },
     {
         title: 'Domains',
         icon: '🚀',
         skills: [
-            { name: 'Full Stack Development' },
             { name: 'Machine Learning' },
+            { name: 'Deep Learning' },
+            { name: 'Full Stack Development' },
+            { name: 'MLOps' },
             { name: 'Data Engineering' },
-            { name: 'Blockchain (ICP)' },
         ],
     },
 ]
